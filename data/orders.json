@@ -1,0 +1,971 @@
+[
+  {
+    "id": "order-1748407604027-433",
+    "customer": {
+      "name": "عمر محمود",
+      "phone": "01127911342",
+      "address": "التجمع الاول الشباب الجنوبي",
+      "city": "القاهرة",
+      "postalCode": "",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748406875234-696",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/c6bea5ee-7d30-4aae-a7ae-41325fbaefc0.jpg",
+        "size": "L",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 50,
+    "total": 500,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-05-28T04:46:44.027Z"
+  },
+  {
+    "id": "order-1748408231759-19",
+    "customer": {
+      "name": "محمود خالد ",
+      "phone": "019203231",
+      "address": "sdsdsd",
+      "city": "الدقهلية",
+      "postalCode": "",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748406875234-696",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/c6bea5ee-7d30-4aae-a7ae-41325fbaefc0.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 70,
+    "total": 520,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-05-28T04:57:11.759Z"
+  },
+  {
+    "id": "order-1748408557474-997",
+    "customer": {
+      "name": "احمد",
+      "phone": "010203023203",
+      "phone2": "01009202902",
+      "address": "سيييي",
+      "city": "الفيوم",
+      "postalCode": "",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748408518685-708",
+        "name": "T-shirt Barcelona(Black)",
+        "price": 500,
+        "image": "/images/products/bc1c7eca-ab4c-4299-83a4-f276b5d96d82.jpg",
+        "size": "XL",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 500,
+    "shipping": 60,
+    "total": 560,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-05-28T05:02:37.474Z"
+  },
+  {
+    "id": "order-1748408936973-496",
+    "customer": {
+      "name": " السيد ",
+      "phone": "010092092029",
+      "address": "بحه",
+      "city": "القليوبية",
+      "postalCode": "",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748408518685-708",
+        "name": "T-shirt Barcelona(Black)",
+        "price": 500,
+        "image": "/images/products/bc1c7eca-ab4c-4299-83a4-f276b5d96d82.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 500,
+    "shipping": 60,
+    "total": 560,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-05-28T05:08:56.973Z"
+  },
+  {
+    "id": "order-1748409213188-515",
+    "customer": {
+      "name": "محمود خالد ",
+      "phone": "0100920229",
+      "phone2": "019202032",
+      "address": "سيسيسي",
+      "city": "القاهرة",
+      "postalCode": "",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748408518685-708",
+        "name": "T-shirt Barcelona(Black)",
+        "price": 500,
+        "image": "/images/products/bc1c7eca-ab4c-4299-83a4-f276b5d96d82.jpg",
+        "size": "XL",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 500,
+    "shipping": 50,
+    "total": 550,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-05-28T05:13:33.188Z"
+  },
+  {
+    "id": "order-1748676752048-904",
+    "customer": {
+      "name": "محمود خالد ",
+      "phone": "01092078519",
+      "phone2": "019920323",
+      "address": "سييس",
+      "city": "الوادي الجديد",
+      "postalCode": "",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748406875234-696",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/c6bea5ee-7d30-4aae-a7ae-41325fbaefc0.jpg",
+        "size": "M",
+        "quantity": 1
+      },
+      {
+        "productId": "prod-1748408518685-708",
+        "name": "T-shirt Barcelona(Black)",
+        "price": 500,
+        "image": "/images/products/bc1c7eca-ab4c-4299-83a4-f276b5d96d82.jpg",
+        "size": "XL",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 950,
+    "shipping": 120,
+    "total": 1070,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-05-31T07:32:32.048Z"
+  },
+  {
+    "id": "order-1748682436375-219",
+    "customer": {
+      "name": "السيد",
+      "phone": "0102902302",
+      "address": "سيسيسيسي",
+      "city": "القاهرة",
+      "postalCode": "",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 50,
+    "total": 500,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-05-31T09:07:16.375Z"
+  },
+  {
+    "id": "order-1749271378083-693",
+    "customer": {
+      "name": "omar",
+      "phone": "01092302",
+      "address": "0sadsad",
+      "city": "بني سويف",
+      "postalCode": "",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "L",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 80,
+    "total": 530,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-07T04:42:58.083Z"
+  },
+  {
+    "id": "order-1749300946988-672",
+    "customer": {
+      "name": "مصطفي احمد",
+      "phone": "01030086044",
+      "address": "البدرشين ",
+      "city": "الجيزة",
+      "postalCode": "",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 2
+      }
+    ],
+    "subtotal": 900,
+    "shipping": 50,
+    "total": 950,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-07T12:55:46.988Z"
+  },
+  {
+    "id": "order-1749530231080-214",
+    "customer": {
+      "name": "احمد مجمد هاشم",
+      "phone": "010923020",
+      "phone2": "01000232332",
+      "address": "سويسسسسس",
+      "city": "القاهرة",
+      "postalCode": "",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "L",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 50,
+    "total": 500,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-10T04:37:11.080Z"
+  },
+  {
+    "id": "order-1749532609517-994",
+    "customer": {
+      "name": "omar",
+      "phone": "20109230212",
+      "phone2": "010000000",
+      "address": "السوهاجي",
+      "city": "اسيوط",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-10T05:16:49.517Z"
+  },
+  {
+    "id": "order-1749532656101-843",
+    "customer": {
+      "name": "ميسييييي",
+      "phone": "01000290",
+      "phone2": "0120210021",
+      "address": "منمن",
+      "city": "بورسعيد",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-10T05:17:36.101Z"
+  },
+  {
+    "id": "order-1749533329253-109",
+    "customer": {
+      "name": "تيست تيست",
+      "phone": "80109207851",
+      "phone2": "80109207852",
+      "address": "عين شمس",
+      "city": "اسيوط",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-10T05:28:49.253Z"
+  },
+  {
+    "id": "order-1749533486241-247",
+    "customer": {
+      "name": "احمد مجمد هاشم السيد",
+      "phone": "01092029201",
+      "phone2": "01190292019",
+      "address": "السوهاجي",
+      "city": "اسيوط",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "XL",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-10T05:31:26.241Z"
+  },
+  {
+    "id": "order-1749533682432-762",
+    "customer": {
+      "name": "omar",
+      "phone": "20109230212",
+      "phone2": "01000232332",
+      "address": "bbbbb",
+      "city": "اسيوط",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-10T05:34:42.432Z"
+  },
+  {
+    "id": "order-1749612552210-315",
+    "customer": {
+      "name": "عمر",
+      "phone": "01128911342",
+      "phone2": "01000223432",
+      "address": "بني محيضر",
+      "city": "اسيوط",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-11T03:29:12.210Z"
+  },
+  {
+    "id": "order-1749705740827-874",
+    "customer": {
+      "name": "محمود خالد ",
+      "phone": "01092078518",
+      "address": "messi",
+      "city": "بني سويف",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-12T05:22:20.827Z"
+  },
+  {
+    "id": "order-1749727046760-734",
+    "customer": {
+      "name": "عمر الصاوي",
+      "phone": "01029201920",
+      "address": "كريس",
+      "city": "الإسكندرية",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-12T11:17:26.760Z"
+  },
+  {
+    "id": "order-1750259593269-959",
+    "customer": {
+      "name": "محمود خالد ",
+      "phone": "01092078518",
+      "phone2": "01092078511",
+      "address": "عين شمس الشرقيه ",
+      "city": "القاهرة",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 850,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "XL",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 850,
+    "shipping": 0,
+    "total": 850,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-18T15:13:13.270Z"
+  },
+  {
+    "id": "order-1750259619826-430",
+    "customer": {
+      "name": "محمود خالد ",
+      "phone": "01092078518",
+      "address": "عين مس ",
+      "city": "اسيوط",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1750237405664-931",
+        "name": "T-shirt Barcelona(Black)",
+        "price": 450,
+        "image": "/images/products/34b2ff38-1726-49ee-a0ae-381cc3fc9feb.jpg",
+        "size": "S",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-18T15:13:39.826Z"
+  },
+  {
+    "id": "order-1750259821816-974",
+    "customer": {
+      "name": "شسي",
+      "phone": "01092078518",
+      "address": "ميسي",
+      "city": "القاهرة",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      },
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 900,
+    "shipping": 0,
+    "total": 900,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-18T15:17:01.816Z"
+  },
+  {
+    "id": "order-1750259850629-405",
+    "customer": {
+      "name": "زيزو",
+      "phone": "01092078518",
+      "address": "مصري",
+      "city": "المنيا",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      },
+      {
+        "productId": "prod-1750237405664-931",
+        "name": "T-shirt Barcelona(Black)",
+        "price": 450,
+        "image": "/images/products/34b2ff38-1726-49ee-a0ae-381cc3fc9feb.jpg",
+        "size": "S",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 900,
+    "shipping": 0,
+    "total": 900,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-18T15:17:30.629Z"
+  },
+  {
+    "id": "order-1750260033099-692",
+    "customer": {
+      "name": "اح",
+      "phone": "01092090899",
+      "address": "مسسمس",
+      "city": "بورسعيد",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 850,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      },
+      {
+        "productId": "prod-1750237405664-931",
+        "name": "T-shirt Barcelona(Black)",
+        "price": 0,
+        "image": "/images/products/34b2ff38-1726-49ee-a0ae-381cc3fc9feb.jpg",
+        "size": "S",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 850,
+    "shipping": 0,
+    "total": 850,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-18T15:20:33.099Z"
+  },
+  {
+    "id": "order-1750274779489-555",
+    "customer": {
+      "name": "احمد مجمد هاشم",
+      "phone": "01095438525",
+      "address": "ud",
+      "city": "دمياط",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1748679267025-845",
+        "name": "T-shirt Barcelona(White)",
+        "price": 450,
+        "image": "/images/products/74747478-47d6-476f-a00a-4923f751bfc2.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-18T19:26:19.490Z"
+  },
+  {
+    "id": "order-1751282231470-176",
+    "customer": {
+      "name": "محمود خالد",
+      "phone": "01092078518",
+      "address": "عين شمس الشرقيه",
+      "city": "القاهرة",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1751281799668-804",
+        "name": "T-shirt Barcelona",
+        "price": 450,
+        "image": "/images/products/c9962e03-26ba-418c-9650-da9e52448702.jpeg",
+        "size": "L",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-30T11:17:11.470Z"
+  },
+  {
+    "id": "order-1751291192079-565",
+    "customer": {
+      "name": "ححح",
+      "phone": "01025858639",
+      "phone2": "01149033028",
+      "address": "خخخخ",
+      "city": "الغربية",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1751281799668-804",
+        "name": "T-shirt Barcelona",
+        "price": 450,
+        "image": "/images/products/c9962e03-26ba-418c-9650-da9e52448702.jpeg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-06-30T13:46:32.080Z"
+  },
+  {
+    "id": "order-1751346907963-289",
+    "customer": {
+      "name": "عبدالله سلطان ",
+      "phone": "01283680285",
+      "address": "العامريه ",
+      "city": "الإسكندرية",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1751281799668-804",
+        "name": "T-shirt Barcelona",
+        "price": 450,
+        "image": "/images/products/c9962e03-26ba-418c-9650-da9e52448702.jpeg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "shipped",
+    "createdAt": "2025-07-01T05:15:07.963Z"
+  },
+  {
+    "id": "order-1751357525985-28",
+    "customer": {
+      "name": "احمد خميس حسن ",
+      "phone": "01124831374",
+      "phone2": "01022665997",
+      "address": "البحيره كفر الدوار كوم البركه ",
+      "city": "البحيرة",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1751281799668-804",
+        "name": "T-shirt Barcelona",
+        "price": 450,
+        "image": "/images/products/c9962e03-26ba-418c-9650-da9e52448702.jpeg",
+        "size": "XL",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "processing",
+    "createdAt": "2025-07-01T08:12:05.985Z"
+  },
+  {
+    "id": "order-1751409635427-59",
+    "customer": {
+      "name": "تيست",
+      "phone": "01092078518",
+      "address": "عين شمس ",
+      "city": "القاهرة",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1751281799668-804",
+        "name": "T-shirt Barcelona(Black)",
+        "price": 450,
+        "image": "/images/products/c9962e03-26ba-418c-9650-da9e52448702.jpeg",
+        "size": "Xl",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-07-01T22:40:35.427Z"
+  },
+  {
+    "id": "order-1751418789230-623",
+    "customer": {
+      "name": "اسامه عابدين",
+      "phone": "01040237403",
+      "phone2": "01040237403",
+      "address": "اسوان / ادفو / نجع هلال \n",
+      "city": "اسوان",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1751281799668-804",
+        "name": "T-shirt Barcelona(Black)",
+        "price": 450,
+        "image": "/images/products/c9962e03-26ba-418c-9650-da9e52448702.jpeg",
+        "size": "L",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "processing",
+    "createdAt": "2025-07-02T01:13:09.230Z"
+  },
+  {
+    "id": "order-1751445034730-750",
+    "customer": {
+      "name": "محمود علي التلمه",
+      "phone": "01040304185",
+      "phone2": "01063000192",
+      "address": "كفر الزيات قرية تلبنت قيصر",
+      "city": "الغربية",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1751281799668-804",
+        "name": "T-shirt Barcelona(Black)",
+        "price": 450,
+        "image": "/images/products/c9962e03-26ba-418c-9650-da9e52448702.jpeg",
+        "size": "XXL",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 450,
+    "shipping": 0,
+    "total": 450,
+    "paymentMethod": "cash",
+    "status": "pending",
+    "createdAt": "2025-07-02T08:30:34.730Z"
+  },
+  {
+    "id": "order-1751448770953-620",
+    "customer": {
+      "name": "محمود عيد",
+      "phone": "010 70872797",
+      "phone2": "010 70872797",
+      "address": "الحادقة،  شارع مفتاح،  عمارة 7",
+      "city": "الفيوم",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1751401002168-751",
+        "name": "T-shirt Barcelona(White)",
+        "price": 499,
+        "image": "/images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg",
+        "size": "XXL",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 499,
+    "shipping": 0,
+    "total": 499,
+    "paymentMethod": "cash",
+    "status": "pending",
+    "createdAt": "2025-07-02T09:32:50.953Z"
+  },
+  {
+    "id": "order-1751462264265-721",
+    "customer": {
+      "name": "تيس",
+      "phone": "01019516258",
+      "address": "الاقصر",
+      "city": "السويس",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1751401002168-751",
+        "name": "T-shirt Barcelona(White)",
+        "price": 499,
+        "image": "/images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 499,
+    "shipping": 0,
+    "total": 499,
+    "paymentMethod": "cash",
+    "status": "cancelled",
+    "createdAt": "2025-07-02T13:17:44.265Z"
+  },
+  {
+    "id": "order-1754194461346-712",
+    "customer": {
+      "name": "test test",
+      "phone": "01092092020",
+      "address": "cairo ain shams",
+      "city": "القاهرة",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1754193177449-346",
+        "name": "FCB HALF ZIPPER-(Black)",
+        "price": 650,
+        "image": "/images/products/8628c362-045b-4ddc-b00d-d7af17fa4ec4.jpg",
+        "size": "L",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 650,
+    "shipping": 0,
+    "total": 650,
+    "paymentMethod": "cash",
+    "status": "pending",
+    "createdAt": "2025-08-03T04:14:21.346Z"
+  },
+  {
+    "id": "order-1754224036735-497",
+    "customer": {
+      "name": "Mahmoud khaled Farouk",
+      "phone": "01092078518",
+      "phone2": "01227828211",
+      "address": "ain shams 20 street ",
+      "city": "القاهرة",
+      "country": "Egypt"
+    },
+    "items": [
+      {
+        "productId": "prod-1754223089835-635",
+        "name": "LFC HALF ZIPPER",
+        "price": 650,
+        "image": "/images/products/fcfd79e1-54ff-4ce4-8623-614e969b737b.jpg",
+        "size": "XL",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 650,
+    "shipping": 0,
+    "total": 650,
+    "paymentMethod": "cash",
+    "status": "pending",
+    "createdAt": "2025-08-03T12:27:16.735Z"
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "name": "FCB HALF ZIPPER-(Black)",
+    "description": "Cotton 100% ",
+    "price": 650,
+    "originalPrice": 800,
+    "images": [
+      "/images/products/f4b94663-b844-4564-a792-aa4e79667c9c.jpg"
+    ],
+    "sizeChart": "",
+    "sizes": [
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "sizesStock": {
+      "L": 9,
+      "XL": 10,
+      "XXL": 10
+    },
+    "category": "jersey",
+    "inStock": true,
+    "id": "prod-1754193177449-346",
+    "order": 1
+  },
+  {
+    "name": "LFC HALF ZIPPER",
+    "description": "Liver pool jersey\n \nFabric:Enterlock\n\nCotton 100%\n",
+    "price": 650,
+    "originalPrice": 800,
+    "images": [
+      "/images/products/fcfd79e1-54ff-4ce4-8623-614e969b737b.jpg",
+      "/images/products/d269a7df-f5f1-4abc-951b-c03283e7f593.jpg",
+      "/images/products/899bc738-6c3c-423f-aa36-0a31ef3c1593.jpg"
+    ],
+    "sizeChart": "",
+    "sizes": [
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "sizesStock": {
+      "L": 20,
+      "XL": 19,
+      "XXL": 20
+    },
+    "category": "jersey",
+    "inStock": true,
+    "id": "prod-1754223089835-635",
+    "order": 0
+  },
+  {
+    "name": "ٌRFC HALF ZIPPER-(Black)",
+    "description": "Cotton 100%",
+    "price": 650,
+    "originalPrice": 800,
+    "images": [
+      "/images/products/b119908d-26c5-47f6-b456-afd9cf11a187.jpg",
+      "/images/products/26ca448c-8866-42d0-a082-80ec09938d11.jpg"
+    ],
+    "sizeChart": "",
+    "sizes": [
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "sizesStock": {
+      "L": 20,
+      "XL": 20,
+      "XXL": 20
+    },
+    "category": "jersey",
+    "inStock": true,
+    "id": "prod-1754226760068-91",
+    "order": 2
+  }
+]

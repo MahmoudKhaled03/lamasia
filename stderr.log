@@ -1,0 +1,311 @@
+node:internal/modules/cjs/loader:1404
+  throw err;
+  ^
+
+Error: Cannot find module 'next'
+Require stack:
+- /home/lamaxjjg/lamasia/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1401:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Module._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1487:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/lamaxjjg/lamasia/server.js:3:14)
+    at Module._compile (node:internal/modules/cjs/loader:1730:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/lamaxjjg/lamasia/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.16.0
+node:internal/modules/cjs/loader:1404
+  throw err;
+  ^
+
+Error: Cannot find module 'next'
+Require stack:
+- /home/lamaxjjg/lamasia/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1401:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Module._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1487:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/lamaxjjg/lamasia/server.js:3:14)
+    at Module._compile (node:internal/modules/cjs/loader:1730:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/lamaxjjg/lamasia/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.16.0
+node:internal/modules/cjs/loader:1404
+  throw err;
+  ^
+
+Error: Cannot find module 'next'
+Require stack:
+- /home/lamaxjjg/lamasia/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1401:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Module._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1487:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/lamaxjjg/lamasia/server.js:3:14)
+    at Module._compile (node:internal/modules/cjs/loader:1730:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/lamaxjjg/lamasia/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.16.0
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⨯ The requested resource isn't a valid image for /images/products/c9962e03-26ba-418c-9650-da9e52448702.jpeg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/f2a2e488-ea09-45a3-b6f6-bd1371c2841e.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/c9962e03-26ba-418c-9650-da9e52448702.jpeg received text/html; charset=utf-8
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⨯ The requested resource isn't a valid image for /images/products/16fe6704-3165-4d21-ba41-7d8f86f71ee5.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/16fe6704-3165-4d21-ba41-7d8f86f71ee5.jpg received text/html; charset=utf-8
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⨯ The requested resource isn't a valid image for /images/products/86c1fb49-3bab-4a14-8387-81969e720deb.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8fef195a-af6e-4eca-aa6a-b83030a3bbdb.png received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8fef195a-af6e-4eca-aa6a-b83030a3bbdb.png received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8fef195a-af6e-4eca-aa6a-b83030a3bbdb.png received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8fef195a-af6e-4eca-aa6a-b83030a3bbdb.png received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8fef195a-af6e-4eca-aa6a-b83030a3bbdb.png received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8fef195a-af6e-4eca-aa6a-b83030a3bbdb.png received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8fef195a-af6e-4eca-aa6a-b83030a3bbdb.png received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8fef195a-af6e-4eca-aa6a-b83030a3bbdb.png received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8fef195a-af6e-4eca-aa6a-b83030a3bbdb.png received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8fef195a-af6e-4eca-aa6a-b83030a3bbdb.png received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8fef195a-af6e-4eca-aa6a-b83030a3bbdb.png received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8fef195a-af6e-4eca-aa6a-b83030a3bbdb.png received text/html; charset=utf-8
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/8783d145-6c71-4262-8b3b-8ed307ae1c39.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/084d2653-5c90-42c3-adff-7e8639a56cd8.jpg received text/html; charset=utf-8
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⨯ The requested resource isn't a valid image for /images/products/df468e24-7b55-44ca-8e96-c374cd4749da.jpg received text/html; charset=utf-8
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/9ea57253-22c1-432f-9f40-21ce93d7a863.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/6afd1cf9-1505-4d18-b568-18f9116d456a.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/c4924d66-698f-4050-a2f1-16ed4b89698f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⨯ The requested resource isn't a valid image for /images/products/4475d28e-79b0-4cb5-b979-f5f535784c4f.jpg received text/html; charset=utf-8
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⨯ The requested resource isn't a valid image for /images/products/c9962e03-26ba-418c-9650-da9e52448702.jpeg/../../../../../../../etc/passwd received text/html; charset=utf-8
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+ ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
